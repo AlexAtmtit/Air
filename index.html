@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VAYOR — воздух из Гималаев в коллекционном флаконе. История его происхождения и первый выпуск.">
+  <meta name="theme-color" content="#172125">
+  <title>VAYOR — Воздух с высоты</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./assets/fonts/fonts.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./story.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#story">К содержанию</a>
+  <header class="masthead">
+    <a class="wordmark" href="#summit" aria-label="VAYOR, к началу">VAYOR</a>
+    <nav aria-label="Главы">
+      <a href="#origin">Истоки</a>
+      <a href="#vessel">Флакон</a>
+      <a href="#edition">Выпуск</a>
+    </nav>
+    <a class="masthead-action" href="#edition">Первый выпуск <span class="arrow" aria-hidden="true"></span></a>
+    <div class="reading-line" aria-hidden="true"></div>
+  </header>
+
+  <main id="story" class="story" tabindex="-1">
+    <section id="summit" class="chapter chapter--summit" aria-labelledby="summit-title" data-tone="dark">
+      <div class="stage">
+        <div class="scene" aria-hidden="true">
+          <img class="scene-image" src="./assets/images/summit.webp" srcset="./assets/images/summit-small.webp 900w, ./assets/images/summit.webp 1536w" sizes="(max-width: 700px) 140vw, 100vw" width="1536" height="1024" fetchpriority="high" alt="">
+        </div>
+        <div class="chapter-content">
+          <h1 id="summit-title">
+            <span class="hero-line"><span>Воздух</span></span>
+            <span class="hero-line"><span>с высоты.</span></span>
+          </h1>
+          <p>Воздух из Гималаев<br>в коллекционном флаконе.</p>
+          <a class="button button--ivory" href="#edition">Смотреть выпуск <span class="arrow" aria-hidden="true"></span></a>
+        </div>
+        <div class="scene-footer">
+          <a class="scroll-link" href="#origin"><span class="scroll-icon"><span class="arrow" aria-hidden="true"></span></span> К истокам</a>
+          <span class="scene-caption">Гималаи над облаками</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="origin" class="chapter chapter--origin" aria-labelledby="origin-title" data-tone="dark">
+      <div class="stage">
+        <div class="scene" aria-hidden="true">
+          <img class="scene-image" src="./assets/images/valley.webp" srcset="./assets/images/valley-small.webp 900w, ./assets/images/valley.webp 1536w" sizes="(max-width: 700px) 140vw, 100vw" width="1536" height="1024" decoding="async" alt="">
+        </div>
+        <div class="chapter-content">
+          <h2 id="origin-title">У воздуха<br>есть адрес.</h2>
+          <p>История каждого выпуска начинается в Гималаях. Район, высота и дата сбора найдут своё место в паспорте происхождения.</p>
+          <a href="#vessel" class="text-link">Рассмотреть флакон <span class="arrow" aria-hidden="true"></span></a>
+        </div>
+        <div class="scene-footer">
+          <span class="scene-caption">Гималайское высокогорье</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="vessel" class="chapter chapter--vessel" aria-labelledby="vessel-title" data-tone="dark">
+      <div class="stage">
+        <div class="scene">
+          <picture class="vessel-image">
+            <source media="(max-width: 700px) and (orientation: portrait)" srcset="./assets/images/vessel-mobile.webp">
+            <img class="scene-image" src="./assets/images/vessel.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Прозрачный флакон VAYOR с металлической крышкой и бумажной этикеткой на камне">
+          </picture>
+          <img class="scene-image detail-image" id="detail-image" src="./assets/images/detail.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Фактура этикетки, край стекла и насечка на металлической крышке крупным планом" aria-hidden="true">
+        </div>
+        <div class="chapter-content">
+          <h2 id="vessel-title">Форма<br>воздуха.</h2>
+          <p>Прозрачное стекло, сатинированный металл и этикетка из фактурной бумаги.</p>
+          <button class="text-link detail-toggle" type="button" aria-controls="detail-image" aria-pressed="false" hidden>Детали флакона <span class="lens-icon" aria-hidden="true"></span></button>
+        </div>
+        <div class="scene-footer">
+          <span class="scene-caption">Флакон VAYOR</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="edition" class="chapter chapter--edition" aria-labelledby="edition-title" data-tone="light">
+      <div class="stage">
+        <div class="scene">
+          <picture>
+            <source media="(max-width: 1000px) and (orientation: portrait)" srcset="./assets/images/collection-mobile.webp">
+            <img class="scene-image" src="./assets/images/collection.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Флакон VAYOR, светлый футляр и карточка происхождения на известняке">
+          </picture>
+        </div>
+        <div class="chapter-content">
+          <h2 id="edition-title">Первый <br>выпуск.</h2>
+          <p>Гималайский воздух в коллекционном флаконе с футляром и паспортом происхождения.</p>
+          <div class="edition-price">
+            <span class="price">$480</span>
+            <span class="price-label">Ориентир цены<br>в долларах США</span>
+          </div>
+          <details class="edition-details">
+            <summary class="button button--ink">Что в комплекте <span class="plus-icon" aria-hidden="true"></span></summary>
+            <ul>
+              <li>Стеклянный флакон VAYOR</li>
+              <li>Футляр из фактурной бумаги</li>
+              <li>Паспорт с районом, высотой и датой сбора</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="#summit" aria-label="VAYOR, к началу">VAYOR</a>
+    <p>Гималайский воздух · бренд из США</p>
+    <a class="text-link" href="#summit">К началу <span class="arrow arrow--up" aria-hidden="true"></span></a>
+  </footer>
+</body>
+</html>
